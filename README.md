@@ -38,11 +38,7 @@ for (image, label) in dataloader:
 
 ## Training Code
 
-Coming soon
-
-## Testing code
-
-Coming soon
+Check out this repository : https://github.com/carloalbertobarbano/contrastive-learning-brain-mri
 
 ## Citing
 
